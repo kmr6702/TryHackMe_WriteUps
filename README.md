@@ -21,6 +21,7 @@ Write-ups are organized by path (e.g., `/Hacker-Holidays`), with one file for ea
 | [Room 404](HackerHolidays2026/Room_404.md) | Hacker Holidays |
 | [Complimentary](HackerHolidays2026/Complimentary.md) | Hacker Holidays |
 | [Packed Light](HackerHolidays2026/Packed_Light.md) | Hacker Holidays |
+| [Overheard at Breakfast](HackerHolidays2026/Overheard_At_Breakfast) | Hacker Holidays |
 
 ## Tools & Skills 
 Nmap, SSH, Linux CLI 
