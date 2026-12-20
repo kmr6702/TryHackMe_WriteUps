@@ -23,6 +23,7 @@ Write-ups are organized by event or learning path (e.g., `/HackerHolidays2026`, 
 | [Packed Light](HackerHolidays2026/Packed_Light.md) | Hacker Holidays |
 | [Overheard at Breakfast](HackerHolidays2026/Overheard_At_Breakfast.md) | Hacker Holidays |
 | [Who's Home](AdventOfCyber2026/Who's_Home.md) | Advent of Cyber |
+| [Footprints in the Snow](AdventOfCyber2026/Footprints_in_the_Snow.md) | Advent of Cyber |
 
 ## Tools & Skills 
 Nmap, SSH, Linux CLI 
