@@ -46,5 +46,5 @@ from being able to move further into the system.
   - Knowing how to narrow down what you are looking at can help you identify an attack faster
   - Brute-force attacks can be successful on SSH, and strong password policies should be utilized to help defend against these attacks 
   - Understand the difference between noise and an impact. Any user can mistype a password, but knowing how to differentiate between human error and an attack is a key part of cybersecurity 
-  -
+ 
 
